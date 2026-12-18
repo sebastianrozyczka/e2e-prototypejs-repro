@@ -1,0 +1,15 @@
+{
+  "name": "e2e-array-tojson-repro",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.22.3 || >=24.8.0"
+  },
+  "scripts": {
+    "test": "e2e run"
+  },
+  "devDependencies": {
+    "@e2e-dev/web": "0.18.0-nightly-20261218142821",
+    "e2e": "0.27.0-nightly-20261218142821"
+  }
+}
