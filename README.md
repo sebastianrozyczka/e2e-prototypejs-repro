@@ -57,6 +57,6 @@ All 8 `webkit` tests pass. On e2e 0.26.1 / @e2e-dev/web 0.17.2, where Chromium r
 
 | Package | Version |
 | --- | --- |
-| e2e | 0.27.0-nightly-20261218142821 |
-| @e2e-dev/web | 0.18.0-nightly-20261218142821 |
+| e2e | 0.27.0-nightly-20261219031729 |
+| @e2e-dev/web | 0.18.0-nightly-20261219031729 |
 | Node | 26 |

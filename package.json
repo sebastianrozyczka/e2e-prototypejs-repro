@@ -10,9 +10,9 @@
     "typecheck": "tsc"
   },
   "devDependencies": {
-    "@e2e-dev/web": "0.18.0-nightly-20261218142821",
+    "@e2e-dev/web": "0.18.0-nightly-20261219031729",
     "@types/node": "26.6.12",
-    "e2e": "0.27.0-nightly-20261218142821",
+    "e2e": "0.27.0-nightly-20261219031729",
     "typescript": "7.1.2"
   }
 }
