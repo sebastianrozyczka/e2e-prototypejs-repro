@@ -2,7 +2,7 @@
 
 Reproduces how [e2e](https://github.com/e2e-inc/e2e)'s Chromium engine gives wrong results, wrong error codes or crashes on pages that load [Prototype.js](https://github.com/prototypejs/prototype), because its in-page code uses four built-ins that Prototype.js changes. No API key is needed.
 
-Issue: TBD
+Issue: https://github.com/e2e-inc/e2e/issues/3475
 
 ```bash
 npm install
